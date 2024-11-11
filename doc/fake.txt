@@ -211,7 +211,7 @@ fake#load({dictname})						*fake#load()*
 
 fake#define({keyname}, {code})					*fake#define()*
 	Define a code snippet that will be executed in fake#gen().
-	The {code} must be an expression capable of evaluating with *eval()* .
+	The {code} must be an expression capable of evaluating with |eval()| .
 	{keyname} should consist of [a-zA-Z0-9_/]
 
 fake#gen({keyname})						*fake#gen()*
